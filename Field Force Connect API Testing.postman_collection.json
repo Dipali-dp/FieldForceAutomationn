@@ -1,0 +1,243 @@
+{
+  "info": {
+    "_postman_id": "a8cb636a-6eb6-4539-87de-e851709535f7",
+    "name": "Field Force Connect API Testing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56879012"
+  },
+  "item": [
+    {
+      "name": "Get CRM Stats",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Pending Requests Count",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login Authentication",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json, text/plain, */*"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9,mr;q=0.8"
+          },
+          {
+            "key": "content-type",
+            "value": "application/json"
+          },
+          {
+            "key": "origin",
+            "value": "https://test.fieldforceconnect.com"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://test.fieldforceconnect.com/auth/login"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?1"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Android\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-origin"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
+          },
+          {
+            "key": "Cookie",
+            "value": "DeviceId=d639610a-32b1-41d4-a3ef-ba636ce7434a"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\":\"dipalipawar07119@gmail.com\",\"password\":\"Dipali_07\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test.fieldforceconnect.com/api/account/authenticate",
+          "protocol": "https",
+          "host": [
+            "test",
+            "fieldforceconnect",
+            "com"
+          ],
+          "path": [
+            "api",
+            "account",
+            "authenticate"
+          ]
+        },
+        "description": "Generated from cURL: curl --url 'https://test.fieldforceconnect.com/api/account/authenticate' \\\r\n  -H 'accept: application/json, text/plain, */*' \\\r\n  -H 'accept-language: en-US,en;q=0.9,mr;q=0.8' \\\r\n  -H 'content-type: application/json' \\\r\n  -b 'DeviceId=d639610a-32b1-41d4-a3ef-ba636ce7434a' \\\r\n  -H 'origin: https://test.fieldforceconnect.com' \\\r\n  -H 'priority: u=1, i' \\\r\n  -H 'referer: https://test.fieldforceconnect.com/auth/login' \\\r\n  -H 'sec-ch-ua: \"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"' \\\r\n  -H 'sec-ch-ua-mobile: ?1' \\\r\n  -H 'sec-ch-ua-platform: \"Android\"' \\\r\n  -H 'sec-fetch-dest: empty' \\\r\n  -H 'sec-fetch-mode: cors' \\\r\n  -H 'sec-fetch-site: same-origin' \\\r\n  -H 'user-agent: Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36' \\\r\n  --data-raw '{\"username\":\"dipalipawar07119@gmail.com\",\"password\":\"Dipali_07\"}'"
+      },
+      "response": []
+    },
+    {
+      "name": "Login Authentication",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json, text/plain, */*"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9,mr;q=0.8"
+          },
+          {
+            "key": "content-type",
+            "value": "application/json"
+          },
+          {
+            "key": "origin",
+            "value": "https://test.fieldforceconnect.com"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://test.fieldforceconnect.com/auth/login"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?1"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Android\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-origin"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
+          },
+          {
+            "key": "Cookie",
+            "value": "DeviceId=d639610a-32b1-41d4-a3ef-ba636ce7434a"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\":\"dipalipawar07119@gmail.com\",\"password\":\"Dipali_07\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test.fieldforceconnect.com/api/account/authenticate",
+          "protocol": "https",
+          "host": [
+            "test",
+            "fieldforceconnect",
+            "com"
+          ],
+          "path": [
+            "api",
+            "account",
+            "authenticate"
+          ]
+        },
+        "description": "Generated from cURL: curl --url 'https://test.fieldforceconnect.com/api/account/authenticate' \\\r\n  -H 'accept: application/json, text/plain, */*' \\\r\n  -H 'accept-language: en-US,en;q=0.9,mr;q=0.8' \\\r\n  -H 'content-type: application/json' \\\r\n  -b 'DeviceId=d639610a-32b1-41d4-a3ef-ba636ce7434a' \\\r\n  -H 'origin: https://test.fieldforceconnect.com' \\\r\n  -H 'priority: u=1, i' \\\r\n  -H 'referer: https://test.fieldforceconnect.com/auth/login' \\\r\n  -H 'sec-ch-ua: \"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"' \\\r\n  -H 'sec-ch-ua-mobile: ?1' \\\r\n  -H 'sec-ch-ua-platform: \"Android\"' \\\r\n  -H 'sec-fetch-dest: empty' \\\r\n  -H 'sec-fetch-mode: cors' \\\r\n  -H 'sec-fetch-site: same-origin' \\\r\n  -H 'user-agent: Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36' \\\r\n  --data-raw '{\"username\":\"dipalipawar07119@gmail.com\",\"password\":\"Dipali_07\"}'"
+      },
+      "response": []
+    },
+    {
+      "name": "Add customer from dashboard page",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}
